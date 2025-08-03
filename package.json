@@ -18,6 +18,7 @@
   "homepage": "https://github.com/roro12529/ucrp#readme",
   "dependencies": {
     "@discordjs/voice": "^0.18.0",
+    "axios": "^1.11.0",
     "discord.js": "^14.21.0",
     "dotenv": "^17.2.1",
     "opusscript": "^0.0.8"
